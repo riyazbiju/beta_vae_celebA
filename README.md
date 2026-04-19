@@ -2,13 +2,6 @@
 
 # Variational Autoencoders (VAE) with β-VAE Variants - CelebA Dataset Analysis
 
-**Submitted by:**
-
-* Riya Biju - 10000742
-* Harsha Sathish - 10001000
-* Harshith Babu Prakash Babu - 10001191
-
----
 
 ## Project Overview
 
@@ -118,14 +111,3 @@ Each experimental configuration generates the following outputs:
 * **Dataset:** CelebA (Large-scale CelebFaces Attributes Dataset)
 * **Reference Paper:** β-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework (Higgins et al., ICLR 2017)
 
----
-
-## Submitted by:
-
-* Riya Biju
-* Harsha Sathish
-* Harshith Babu Prakash Babu
-
-**Course:** Computer Vision - Portfolio Exam 3  
-**Institution:** Technische Hochschule Würzburg-Schweinfurt (THWS)  
-**Program:** Master of Science - Artificial Intelligence
